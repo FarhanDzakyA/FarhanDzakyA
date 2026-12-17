@@ -11,7 +11,7 @@
 
 ###
 
-<h2 data-importer="text" align="center">Web Developer, Software Engineer & AI Enthusiast</h2>
+<h3 data-importer="text" align="center">Web Developer, Software Engineer & AI Enthusiast</h3>
 
 ###
 
