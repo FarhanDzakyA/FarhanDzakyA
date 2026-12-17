@@ -11,7 +11,7 @@
 
 ###
 
-<h3 data-importer="text" align="center">Web Developer, Software Engineer & AI Enthusiast</h3>
+<h2 data-importer="text" align="center">Web Developer, Software Engineer & AI Enthusiast</h2>
 
 ###
 
@@ -26,7 +26,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+<h2 data-importer="text" align="left">👩‍💻  About Me</h2>
 
 ###
 
@@ -45,7 +45,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">🛠 Languages and Tools</h3>
+<h2 data-importer="text" align="left">🛠 Languages and Tools</h2>
 
 ###
 
@@ -109,7 +109,7 @@
 
 ###
 
-<h3 data-importer="text" align="left">🔥 My Stats :</h3>
+<h2 data-importer="text" align="left">🔥 My Stats :</h2>
 
 ###
 
